@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Currency Converter Agent</title>
+</head>
+<body>
+  <h1>Currency Converter Agent</h1>
+  <form method="post" action="/">
+    <input type="text" name="question" value="{{ question }}" size="50"
+           placeholder="e.g. 100 USD to INR">
+    <button type="submit">Convert</button>
+  </form>
+
+  {% if error %}
+    <p style="color: red;">{{ error }}</p>
+  {% endif %}
+
+  {% if answer %}
+    <h3>Answer</h3>
+    <p style="white-space: pre-line;">{{ answer }}</p>
+  {% endif %}
+</body>
+</html>
